@@ -1,0 +1,33 @@
+
+# Data Collection
+yfinance
+requests
+
+# Data Analysis
+pandas
+numpy
+scipy
+
+# Data Visualization
+matplotlib
+seaborn
+plotly
+
+# Database Connectivity
+sqlalchemy
+pymysql
+
+# Dashboard
+streamlit
+
+# Financial Analysis
+PyPortfolioOpt
+
+# Jupyter Notebook
+jupyter
+ipykernel
+
+# Utilities
+python-dotenv
+openpyxl
+tqdm
