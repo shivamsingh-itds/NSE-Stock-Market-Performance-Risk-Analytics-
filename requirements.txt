@@ -13,15 +13,30 @@ matplotlib
 seaborn
 plotly
 
-# Database Connectivity
+# Database
 sqlalchemy
 pymysql
+
+# Machine Learning
+scikit-learn
+xgboost
+lightgbm
+joblib
+
+# Time Series Analysis
+statsmodels
+
+# Deep Learning (Optional)
+torch
+
+# Financial Analysis
+PyPortfolioOpt
 
 # Dashboard
 streamlit
 
-# Financial Analysis
-PyPortfolioOpt
+# Explainable AI
+shap
 
 # Jupyter Notebook
 jupyter
